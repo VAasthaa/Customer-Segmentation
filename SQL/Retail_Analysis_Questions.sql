@@ -1,14 +1,4 @@
--- =====================================================================
--- CUSTOMER SEGMENTATION PROJECT - Part 2: Business questions
--- Uses the clean `sales` table (and `transactions` for cancellations).
--- Sections A-G follow the business problem:
---   A. How is the business doing?        E. RFM segmentation (core)
---   B. What do cancellations cost?       F. Who to target, and what it's worth
---   C. How concentrated is revenue?      G. Do customers come back? (cohorts)
---   D. New vs returning customers
--- Tables created for Power BI: customer_rfm, cohort_retention
--- Note: the data ends on 2011-12-09, so December 2011 is a partial month.
--- =====================================================================
+
 USE retail_analytics;
 
 
